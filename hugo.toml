@@ -1,0 +1,4 @@
+baseURL = 'https://efoliveira.com/'
+locale = 'en-us'
+title = 'Edgard Oliveira'
+theme = ["PaperMod"]
